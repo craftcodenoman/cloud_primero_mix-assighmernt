@@ -1,0 +1,78 @@
+
+
+YOUTUBE --> LINK -->
+RESTful CRUD API with Node.js, Express, and PostgreSQL|| Schema Creation using Sequelize || PART-1
+
+create a  Desktop folder
+open vs code
+first time install PostgresSQL
+Create a folder name server
+open terminal
+cd server
+npm init
+npm i nodemon express
+npm install --save sequelize
+npm install --save pg pg-hstore 
+check depencies
+creata a file index.js
+Depencies changes --> "type": "module",
+Depencies changes -->  Script --> "start": "nodemon index.js",
+after The code run --> npm run satrt
+
+create a folder postgres and file postgres.js
+copy code Sequelize Documents for connecting DataBase
+postgres file mai say --> select database for dialect:  'postgres'
+
+import { Sequelize } from 'sequelize';
+open pgAdmin
+set this --> const sequelize = new Sequelize('database--> postgres', 'username' --> roort , 'password--> root'
+
+
+
+
+YOUTUBE -->
+RESTful CRUD API with Node.js, Express, and PostgreSQL|| Schema Creation using Sequelize || PART-2
+
+create a 3 folder 
+postgres 1 folder mai --> view 
+server 2 folder mai --> controller --> model 
+model k folder mai file create karni hai --> userSchema.js
+create a userSchema code line # 1 To 26
+
+
+YOUTUBE -->
+RESTful CRUD API with Node.js, Express, and PostgreSQL || GET-Method || PART-3
+
+creata a file folder-name view --> route.js
+all files checking 
+create a file controller --> userController.js
+CHECK Api for get method
+
+YOUTUBE -->
+RESTful CRUD API with Node.js, Express, and PostgreSQL|| POST-Method || PART-4
+
+codes
+npm i cors
+testing Api for thunder client
+chaeck api for post
+
+
+YOUTUBE  -->
+RESTful CRUD API with Node.js, Express, and PostgreSQL|| PUT Method || PART-5
+
+check api for updated
+
+
+Youtube ==>
+RESTful CRUD API with Node.js, Express, and PostgreSQL|| DELETE Method || PART-6
+
+check api for delete
+check all code
+Final code
+
+
+// connect with frontend
+// http://localhost:5000/routes name
+// 
+
+
